@@ -7,6 +7,15 @@ __MACOSX/
 *.mp4
 *build/
 *.pem
+*.key
+*.csr
+*.p12
+.env
+.env.*
+*.log
+*.tar
+*.tar.gz
+*.zip
 *.webm
 *.jpg
 *.svo
