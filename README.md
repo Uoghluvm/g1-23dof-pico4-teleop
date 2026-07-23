@@ -244,7 +244,7 @@ conda activate tv
 
 ```bash
 cd ~
-git clone https://github.com/Uoghluvm/g1-23dof-pico4-teleop.git
+git clone https://github.com/Uoghluvm/g1-23dof-pico4-teleop.git ~/xr_teleoperate
 cd ~/xr_teleoperate
 git submodule update --init --recursive --depth 1
 ```
